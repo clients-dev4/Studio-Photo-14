@@ -11,6 +11,6 @@ Copie fidèle de studio-photo-91.fr, sans WordPress. Rien à installer : il suff
 
 ## À adapter avant la mise en ligne
 
-1. **E-mail des formulaires** : remplacer `contact@votre-domaine.fr` dans `index.html` et `photo-studio-pro.html` (attribut `data-mailto`). Sans serveur, les formulaires ouvrent la messagerie du visiteur avec le message déjà rempli.
+1. **E-mail des formulaires** : `hype-store-91@outlook.fr`, dans `index.html` et `photo-studio-pro.html` (attribut `data-mailto`) et dans le bandeau de la page contact. Sans serveur, les formulaires ouvrent la messagerie du visiteur avec le message déjà rempli.
 2. **Textes** : ils viennent du site 91 (Évry-Courcouronnes, Essonne). À réécrire pour le 14.
 3. **Restes de la démo du thème**, gardés tels quels pour coller à l'original : noms de l'équipe, FAQ et extraits de blog en lorem ipsum, page Réalisations vide. À remplacer par du vrai contenu.
