@@ -175,7 +175,7 @@
       const label = query ? `« ${query} »` : `la catégorie « ${cat.replace(/-/g, ' ')} »`;
       const note = document.createElement('p');
       note.className = 'search-result';
-      note.innerHTML = `${shown ? shown + ' article(s) pour ' : 'Aucun article pour '}${label.replace(/</g, '&lt;')} · <a href="studio-de-photographie.html">tout afficher</a>`;
+      note.innerHTML = `${shown ? shown + ' article(s) pour ' : 'Aucun article pour '}${label.replace(/</g, '&lt;')} · <a href="https://studio-photo-91.fr/studio-de-photographie.html">tout afficher</a>`;
       grid.before(note);
       const pag = $('.pagination');
       if (pag) pag.closest('nav').hidden = true;
